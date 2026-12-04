@@ -2,4 +2,4 @@
 
 Happy to connect!
 
-[![Khiem’s GitHub stats](https://github-readme-stats.vercel.app/api?username=lhkhiem28)](https://github.com/anuraghazra/github-readme-stats)
+[![Khiem’s GitHub stats](./profile/stats.svg)](https://github.com/stats-organization/github-readme-stats-action)
