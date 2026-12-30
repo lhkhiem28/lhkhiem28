@@ -8,8 +8,8 @@
         role="img"
         aria-labelledby="descId"
       >
-        <title id="titleId">Khiem Le&#39;s GitHub Stats, Rank: B-</title>
-        <desc id="descId">Total Stars Earned: 100, Total Commits  (last year) : 27, Total PRs: 0, Total Issues: 17, Contributed to (last year): 2</desc>
+        <title id="titleId">Khiem Le&#39;s GitHub Stats, Rank: C+</title>
+        <desc id="descId">Total Stars Earned: 100, Total Commits  (last year) : 0, Total PRs: 0, Total Issues: 0, Contributed to (last year): 0</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 170.62154936979118;
+        stroke-dashoffset: 195.47687622336494;
       }
     }
   
@@ -150,7 +150,7 @@
         <g class="rank-text">
           
         <text x="-5" y="3" alignment-baseline="central" dominant-baseline="central" text-anchor="middle" data-testid="level-rank-icon">
-          B-
+          C+
         </text>
       
         </g>
@@ -176,7 +176,7 @@
         x="204.01"
         y="12.5"
         data-testid="commits"
-      >27</text>
+      >0</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -198,7 +198,7 @@
         x="204.01"
         y="12.5"
         data-testid="issues"
-      >17</text>
+      >0</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
@@ -209,7 +209,7 @@
         x="204.01"
         y="12.5"
         data-testid="contribs"
-      >2</text>
+      >0</text>
     </g>
   </g>
     </svg>
